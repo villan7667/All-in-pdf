@@ -1,4 +1,19 @@
 # All in One PDF
+<p align="center">
+  <a href="https://all-pdf-villan7667.netlify.app/">
+    <img src="https://img.shields.io/badge/Live%20Demo-🌐%20Visit-green?style=for-the-badge" alt="Live Demo"/>
+  </a>
+  &nbsp;
+  <a href="https://drive.google.com/file/d/1zPUgca7HHYfAl9ZoY5SmwYUEpYl6CEDN/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Download%20APK-📱%20Android-blue?style=for-the-badge" alt="APK Download"/>
+  </a>
+</p>
+
+
+<img width="1893" height="822" alt="image" src="https://github.com/user-attachments/assets/c67c3467-66ca-4e36-8b41-26e8df765fe8" />
+
+<img width="1647" height="802" alt="image" src="https://github.com/user-attachments/assets/e5da8d6e-8adf-421e-94bb-8b08cd133fc0" />
+
 
 A modern, privacy-first, client-side PDF toolkit inspired by iLovePDF. Every operation runs directly inside your browser—files never leave your device and no backend server is required.
 
