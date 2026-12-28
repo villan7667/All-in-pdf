@@ -52,6 +52,9 @@
   margin: 0;
   padding: 0;
 }
+iframe#nl-badge-frame {
+  display: none;
+}
 
 html {
   scroll-behavior: smooth;
